@@ -6,7 +6,7 @@ A catalogue of files in the retail *Star Wars Jedi Knight: Dark Forces II* (JK) 
 
 **The best way to read this catalogue is the website:** [drumsin.github.io/jk-mots-unused-content](https://drumsin.github.io/jk-mots-unused-content/). It has a sidebar for every section, jump links to each finding, search, and a light/dark theme. A stable link looks like [Finding 34](https://drumsin.github.io/jk-mots-unused-content/g-hints-in-comments/#finding-34).
 
-Have a new finding, a correction, or a file worth another look? [Open an issue](https://github.com/Drumsin/jk-mots-unused-content/issues/new/choose) on GitHub. Screenshots and exact file names help a lot. If you don't use GitHub, you can still post in Discord and it will be relayed here.
+Have a new finding, a correction, or a file worth another look? [Open an issue](https://github.com/Drumsin/jk-mots-unused-content/issues/new/choose) on GitHub. Screenshots and exact file names help a lot.
 
 ## Other copies of the text
 
