@@ -2,7 +2,7 @@
 
 A catalogue of files in the retail *Star Wars Jedi Knight: Dark Forces II* (JK) and *Mysteries of the Sith* (MotS) data that the games never load, or that point at files which do not exist. Many of them are leftovers from cut levels, early tests, and earlier versions of models and scripts.
 
-**Current version: v2.2** (November 2026)
+**Current version: v2.3** (November 2026)
 
 **The best way to read this catalogue is the website:** [drumsin.github.io/jk-mots-unused-content](https://drumsin.github.io/jk-mots-unused-content/). It has a sidebar for every section, jump links to each finding, search, and a light/dark theme. A stable link looks like [Finding 34](https://drumsin.github.io/jk-mots-unused-content/g-hints-in-comments/#finding-34).
 
@@ -17,10 +17,10 @@ Have a new finding, a correction, or a file worth another look? [Open an issue](
 
 ## Download a frozen copy
 
-Each numbered release includes a PDF and a zip of the whole folder. The latest is **[v2.2](https://github.com/Drumsin/jk-mots-unused-content/releases/tag/v2.2)**:
+Each numbered release includes a PDF and a zip of the whole folder. The latest is **[v2.3](https://github.com/Drumsin/jk-mots-unused-content/releases/tag/v2.3)**:
 
-- [JK_MotS_Unused_Content_Findings_v2.2.pdf](https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.2/JK_MotS_Unused_Content_Findings_v2.2.pdf)
-- [JK_MotS_Unused_Content_Findings_v2.2.zip](https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.2/JK_MotS_Unused_Content_Findings_v2.2.zip)
+- [JK_MotS_Unused_Content_Findings_v2.3.pdf](https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.3/JK_MotS_Unused_Content_Findings_v2.3.pdf)
+- [JK_MotS_Unused_Content_Findings_v2.3.zip](https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.3/JK_MotS_Unused_Content_Findings_v2.3.zip)
 
 The website and the files in this repository always show the current text. Use the release assets when you want a snapshot that will not change.
 
