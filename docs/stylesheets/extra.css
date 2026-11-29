@@ -851,18 +851,25 @@ html .md-footer-meta.md-typeset .md-social a:active {
   pointer-events: none;
 }
 
-/* Faint dialog-panel texture behind the page; content stays a solid field. */
+/* Faint dialog-panel texture behind the page. One large, heavily faded
+   field (no tile) so the old 414px frame cannot form a square grid. */
 [data-md-color-scheme="default"] body {
   background-color: #faf8f6;
-  background-image: url("../assets/theme/bkdialog-wash.webp");
-  background-repeat: repeat;
-  background-size: 414px auto;
+  background-image:
+    linear-gradient(rgba(250, 248, 246, 0.55), rgba(250, 248, 246, 0.55)),
+    url("../assets/theme/bkdialog-wash.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
 }
 [data-md-color-scheme="slate"] body {
   background-color: #161410;
-  background-image: url("../assets/theme/bkdialog-dark.webp");
-  background-repeat: repeat;
-  background-size: 414px auto;
+  background-image:
+    linear-gradient(rgba(22, 20, 16, 0.55), rgba(22, 20, 16, 0.55)),
+    url("../assets/theme/bkdialog-dark.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
 }
 
 /* Sidebars and content sit on a nearly-opaque panel so type stays readable
@@ -892,3 +899,10 @@ html .md-footer-meta.md-typeset .md-social a:active {
 }
 
 /* Don't let the home H1 compete with the menu wordmark; keep the rule. */
+
+/* Version note on a finding that was moved out of a version-based section. */
+.md-typeset .finding-added {
+  margin: 0.15rem 0 0.85rem;
+  font-size: 0.78em;
+  color: var(--jk-caption);
+}

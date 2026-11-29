@@ -212,3 +212,104 @@ dvboss.3do:   # MODEL 'DVboss0.3do' created from 'LOD MODEL'
 ![yss.3do: ysalamiri shoulder export (the used ysalamiri is ys.3do)](renders/yss.png)
 <figcaption>yss.3do: ysalamiri shoulder export (the used ysalamiri is ys.3do)</figcaption>
 </figure>
+
+<div class="finding-head" markdown="block">
+<span class="game-icons" aria-label="Mysteries of the Sith"><span class="game-icon game-icon--mots" title="Mysteries of the Sith">MotS</span></span>
+## 42. 03trcr.3do: the little tractor from the Katarn farm {#finding-42}
+</div>
+
+<p class="finding-rating">
+<span class="finding-rating__label">Rating:</span>
+<span class="rating-pill rating-pill--partly"><svg class="rating-pill__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 2a8 8 0 0 1 8 8 8 8 0 0 1-8 8z"/></svg>Partly known</span>
+</p>
+
+<p class="finding-added">Added after community feedback in v2.0.</p>
+
+| Game | Archive | Internal path / files |
+|---|---|---|
+| MotS | Resource\JKMRES.GOO | 3do\03trcr.3do; 3do\mat\03trcrww.mat, 03trcrar.mat, 03trcrtp.mat, 03trcrsd.mat, 03trcrtd.mat |
+
+Community modder KnightCop pointed out a small tractor model that the first version of this document did not describe. It is 03trcr.3do ("trcr" = tractor): a boxy rust-orange body on two big hexagonal wheels, with a long perforated boom. It is one mesh with 115 vertices and five textures of its own.
+
+The 03 prefix is JK level 3 (03katarn, the Katarn farm), and the header says it was exported from `Environment\Tractor3` in the JK data folder with exporter ver2.31, one of the earliest versions in the data. The mesh inside is named 04trcr, so it may have been meant for level 4 (04escapehouse) at some point. "Tractor3" suggests there were earlier versions.
+
+JK does not ship this model or its textures at all. MotS ships them in JKMRES.GOO, but nothing loads them: the name (with and without the extension, and as a substring) appears in no level of either game (single player, multiplayer, CTF, Kill the Fool, cutscene levels, S6L1), no template, cog, puppet, sound set, particle or sprite file, and there is no identical copy under another name. Its five textures are used only by this model.
+
+Why it was missed: it was in [mots_unreferenced_assets.csv](https://github.com/Drumsin/jk-mots-unused-content/blob/main/references/mots_unreferenced_assets.csv) ([download](https://github.com/Drumsin/jk-mots-unused-content/raw/main/references/mots_unreferenced_assets.csv)) from the start, but it was not picked for a write-up.
+
+**Evidence**
+
+```
+03trcr.3do:1  # MODEL '03TRCR.3do' created from 'D:\Jedi\Products\JK\Data\3DO\Environment\Tractor3\03TRCR.prj in VISUAL mode with ver2.31.'
+MATERIALS 5:  03TRCRWW.MAT  03TRCRAR.MAT  03TRCRTP.MAT  03TRCRSD.MAT  03TRCRTD.MAT
+MESH 0  NAME 04trcr  VERTICES 115
+References in JK and MotS (code, comments, substrings): none outside the model itself
+```
+
+**Sources**
+
+- Pointed out by community modder KnightCop. No published note naming the file was found.
+
+<figure class="finding-figure" markdown="1">
+![03trcr.3do with its own textures (colormap 20val.cmp is a best guess; closest match to community modder KnightCop's screenshot. 03house.cmp, which JK level 3 uses with the other 03 textures, makes the rust too dark)](renders/03trcr.png)
+<figcaption>03trcr.3do with its own textures (colormap 20val.cmp is a best guess; closest match to community modder KnightCop's screenshot. 03house.cmp, which JK level 3 uses with the other 03 textures, makes the rust too dark)</figcaption>
+</figure>
+
+
+<div class="finding-head" markdown="block">
+<span class="game-icons" aria-label="Jedi Knight"><span class="game-icon game-icon--jk" title="Jedi Knight">JK</span></span>
+## 44. An unfinished saber throw in Jedi Knight {#finding-44}
+</div>
+
+<p class="finding-rating">
+<span class="finding-rating__label">Rating:</span>
+<span class="rating-pill rating-pill--partly"><svg class="rating-pill__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 2a8 8 0 0 1 8 8 8 8 0 0 1-8 8z"/></svg>Partly known</span>
+</p>
+
+<p class="finding-added">Added in v2.2.</p>
+
+| Game | Archive | Internal path / files |
+|---|---|---|
+| JK | Resource\Res2.gob | 3do\sab0.3do, 3do\mat\sabvbld.mat, 3do\key\sab0.key |
+| JK | Episode\JK1.GOB (and most other JK levels) | template +force_saber (model3d=sab0.3do); no cog fires it |
+
+`sab0.3do` is a lightsaber with a solid bright-green blade. The blade mesh uses `SABVBLD.MAT`, whose pixels are all palette index 1: pure green (0, 255, 0) in every JK colormap. Ordinary sabers in JK have no blade model, because the game draws the blade in the engine. A matching spin animation, `sab0.key` (8 frames at 15 fps, from the same Sab0 project), is referenced by no puppet, cog or level.
+
+Almost every JK level still lists a `+force_saber` template that uses this model, but no JK cog ever calls `FireProjectile` or `CreateThing` on it, and JK has no saber-throw inventory power. Mysteries of the Sith later shipped a working saber throw (`force_saberthrow.cog`, with later models such as `sab0gree`). The green-shaft model was the experimental JK version of that idea.
+
+This was easy to miss, and an earlier version of this document wrongly removed `sab0.3do` from the unused list because every JK level names it (see Finding 23 and Appendix F). Being listed in a level template is not the same as being fired. Cogking, a developer on the original game who helped create the COG scripting language, confirmed that the developers were experimenting with a saber throw; the green-shaft model turned up while re-checking this document's asset lists.
+
+**Evidence**
+
+```
+sab0.3do: saber model with a solid blade mesh; material SABVBLD.MAT is 8-bit, all pixels palette index 1 (pure green in every JK colormap)
+sab0.key: 8 frames, 15 fps, from the same Sab0.prj; unreferenced
++force_saber appears in almost every JK JKL; no JK cog fires it; JK items.dat has no f_saberthrow
+MotS ships force_saberthrow.cog and later saber-throw models (sab0gree and related)
+```
+
+**Sources**
+
+- Cogking, a developer on the original game who helped create the COG scripting language, confirmed that the developers were experimenting with a saber throw.
+- The green-shaft model (sab0.3do in Res2.gob) turned up while re-checking this document's asset lists.
+
+<figure class="finding-figure" markdown="1">
+![sab0.3do, the unused JK saber-throw model with its solid green blade (colormap JK 01narsh)](renders/sab0.png)
+<figcaption>sab0.3do, the unused JK saber-throw model with its solid green blade (colormap JK 01narsh)</figcaption>
+</figure>
+
+<figure class="finding-figure" markdown="1">
+![sab0.3do with sab0.key: the unused throw spin (all eight frames overlaid, then each frame in order)](renders/sab0_spin.png)
+<figcaption>sab0.3do with sab0.key: the unused throw spin (all eight frames overlaid, then each frame in order)</figcaption>
+</figure>
+
+<figure class="finding-figure" markdown="1">
+![sabg.3do, a normal JK in-hand saber grip with no blade mesh (the game draws the blade in the engine)](renders/sabg.png)
+<figcaption>sabg.3do, a normal JK in-hand saber grip with no blade mesh (the game draws the blade in the engine)</figcaption>
+</figure>
+
+<figure class="finding-figure" markdown="1">
+![MotS sab0gree.3do, the later shipped saber-throw model, for comparison](renders/sab0gree.png)
+<figcaption>MotS sab0gree.3do, the later shipped saber-throw model, for comparison</figcaption>
+</figure>
+

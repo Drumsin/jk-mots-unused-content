@@ -84,7 +84,7 @@ MotS JKMRES.GOO misc\items.dat:36  tusken_prod  135  0  1  0x0a4  cog=weap_cross
 
 MotS level s4l1 (the escort ship) uses 01narsh.cmp, so its own 41escort.cmp went unused. 01narsh2.cmp is an alternate Nar Shaddaa palette. JK ships 12redmap.cmp and m4redmap.cmp (red variants). None of these four names appears in any file of either game.
 
-dflt.cmp was dropped from this list: JK's copy is unreferenced, but MotS ships its own (different) dflt.cmp and the cutscene level s4l2_ocs loads it.
+dflt.cmp was dropped from this list: JK's copy is unreferenced, but MotS ships its own (different) dflt.cmp and the cutscene level s4l2_ocs loads it. How colormaps colour a texture, and why `dflt.cmp` is a poor fallback, is explained on the [Colormaps](colormaps.md) page.
 
 **Evidence**
 

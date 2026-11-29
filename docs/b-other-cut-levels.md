@@ -70,7 +70,7 @@ MotS ships 43 textures with the 13 prefix that no MotS level loads. Checked agai
 
 Two are not unused: **13wcanw7** is used by MotS level s1l1_rebelbase, and MotS's copy of **13fwater** is byte-identical to the JK texture used in 04escapehouse, 06bbarons and 17asarris.
 
-The 13sky* textures are shown with JK 12escape.cmp, the colormap of the preceding level 12 (12escape). That is a best guess.
+The 13sky* textures are shown with JK 12escape.cmp, the colormap of the preceding level 12 (12escape). That is a best guess. The [Colormaps](colormaps.md#the-13sky-textures) page walks through that comparison, including the MotS m4escape runner-up.
 
 The 13cnsky set is different: it is a grey storm sky, and 13cnsky2 is used by shipped levels (15maw, 17asarris, 17bsarris, 18ascend and some multiplayer maps). Only 13cnsky1 and 13cnsky3 are unused, so this set should not be read as the cut level 13 sky.
 

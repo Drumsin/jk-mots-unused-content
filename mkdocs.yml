@@ -93,24 +93,32 @@ hooks:
 extra_css:
   - stylesheets/extra.css
 
+not_in_nav: |
+  h-community-feedback.md
+  i-added-in-v22.md
+  appendix-g-changelog.md
+
 nav:
   - How to read this catalogue: index.md
-  - Findings:
-    - "A. Road to Baron's Hed": a-barons-hed.md
-    - "B. Other cut or reworked levels": b-other-cut-levels.md
-    - "C. Unused dialogue": c-unused-dialogue.md
-    - "D. Unused and orphaned scripts": d-unused-scripts.md
-    - "E. Weapons, animations and models": e-weapons-animations-models.md
-    - "F. Headers, dates and development machines": f-headers-dates.md
-    - "G. Hints in comments": g-hints-in-comments.md
-    - "H. Added after community feedback": h-community-feedback.md
-    - "I. Added in v2.2": i-added-in-v22.md
-  - Appendices:
-    - "A. Unreferenced asset lists": appendix-a-unreferenced-lists.md
-    - "B. Unused texture contact sheet": appendix-b-texture-sheet.md
-    - "C. Caveats": appendix-c-caveats.md
-    - "D. How to extract these files": appendix-d-extracting-files.md
-    - "E. Sources and credits": appendix-e-credits.md
-    - "F. What the cross-game check changed": appendix-f-cross-game-check.md
-    - "G. Change log": appendix-g-changelog.md
-  - Data Files: data-files.md
+  - Cut levels:
+    - "Road to Baron's Hed": a-barons-hed.md
+    - "Other cut or reworked levels": b-other-cut-levels.md
+  - "Weapons, items and models": e-weapons-animations-models.md
+  - "Enemies and characters": enemies-and-characters.md
+  - "Dialogue and sound": c-unused-dialogue.md
+  - "Scripts": d-unused-scripts.md
+  - Textures, skies and colormaps:
+    - "Unused textures": textures.md
+    - "Unused texture contact sheet": appendix-b-texture-sheet.md
+    - "Colormaps": colormaps.md
+  - Development history:
+    - "Headers, dates and machines": f-headers-dates.md
+    - "Hints in comments": g-hints-in-comments.md
+  - Changelog: changelog.md
+  - References:
+    - "Unreferenced asset lists": appendix-a-unreferenced-lists.md
+    - "Caveats": appendix-c-caveats.md
+    - "How to extract these files": appendix-d-extracting-files.md
+    - "Sources and credits": appendix-e-credits.md
+    - "What the cross-game check changed": appendix-f-cross-game-check.md
+    - "Data files": data-files.md
