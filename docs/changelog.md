@@ -80,3 +80,7 @@ A pass through the catalogue for repeated information and figures that showed th
 - The header now uses the hooded-statue pixel logo, with matching tab and home-screen icons.
 - Subpages show a shorter strip of the unused-content banner; the home page keeps the taller banner.
 - Pointer stubs that only send readers to a finding's real page (for example Scripts `#finding-44`) are no longer headings, so they do not appear in the table of contents. Finding numbers are unchanged. Old anchors still work.
+
+## Colormaps: 12sky3 flecks and the 12sky line (preview, not a numbered findings release)
+
+- The 13sky-grid caption now calls only `12sky3` a real sky of `12escape.jkl`; `12sky` is MotS-only. A short note under the figure explains that the bright orchid flecks on `12sky3`, `12sky` and `13sky04` are painted into those textures, not a palette mistake.
