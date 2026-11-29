@@ -47,8 +47,8 @@ That pick is still a **best guess**: no level file names these materials. It is 
 Every stock Jedi Knight and Mysteries of the Sith colormap uses the same 256-slot layout. The chart below shows stock `dflt.cmp`, which is identical in both games. Indices 0–191 and 255 are shared by every stock level colormap; slots 192–254 change from level to level, with a few exceptions noted on the chart itself.
 
 <figure class="finding-figure" markdown="1">
-![Jedi Knight and Mysteries of the Sith stock colormap palette layout. A numbered 16-by-16 grid of dflt.cmp colours on a dark background, with gold outlines on the fullbright slots, rust outlines on indices 0 and 255, and the level-specific slots 192–254 shown in magenta, plus notes on what uses those slots and which stock files are exceptions.](assets/colormaps/reserved-slots.webp)
-<figcaption>Stock colormap palette layout, drawn from <code>dflt.cmp</code>. Gold outlines mark fullbright slots (1–31 and 63), which stay the same colour at all 64 light levels in every stock colormap. Rust outlines mark the two fixed specials: index 0 (black, used for transparent texels) and index 255 (white). The magenta cells are the 63 level-specific slots, 192–254, which <code>dflt.cmp</code> fills with magenta.</figcaption>
+![Jedi Knight and Mysteries of the Sith stock colormap palette layout. A numbered 16-by-16 grid of dflt.cmp colours, with labels for each reserved range, yellow outlines on the fullbright slots, cyan outlines on indices 0 and 255, and the level-specific slots 192–254 shown as one magenta block with the slot numbers kept, plus notes on what uses those slots and which stock files are exceptions.](assets/colormaps/reserved-slots.webp)
+<figcaption>Stock colormap palette layout, drawn from <code>dflt.cmp</code>. Yellow outlines mark fullbright slots (1–31 and 63), which stay the same colour at all 64 light levels in every stock colormap. Cyan outlines mark the two fixed specials: index 0 (black, used for transparent texels) and index 255 (white). The magenta block covers the 63 level-specific slots, 192–254, which <code>dflt.cmp</code> fills with magenta.</figcaption>
 </figure>
 
 ## Stock palettes
