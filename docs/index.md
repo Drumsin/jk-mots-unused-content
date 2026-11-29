@@ -51,16 +51,15 @@ Each finding also has a rating: a small "Rating:" label and a colored pill with 
 
 <p class="legend-pills"><span class="rating-pill rating-pill--known"><svg class="rating-pill__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg>Known</span><span class="rating-pill rating-pill--partly"><svg class="rating-pill__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 2a8 8 0 0 1 8 8 8 8 0 0 1-8 8z"/></svg>Partly known</span><span class="rating-pill rating-pill--new"><svg class="rating-pill__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1 9 9l-8 3 8 3 3 8 3-8 8-3-8-3z"/></svg>Likely new</span><span class="rating-pill rating-pill--speculative"><svg class="rating-pill__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15.07 11.25-.9.92C13.45 12.89 13 13.5 13 15h-2v-.5c0-1.11.45-2.11 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41a2 2 0 0 0-2-2 2 2 0 0 0-2 2H8a4 4 0 0 1 4-4 4 4 0 0 1 4 4 3.2 3.2 0 0 1-.93 2.25M13 19h-2v-2h2M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10c0-5.53-4.5-10-10-10"/></svg>Speculative</span></p>
 
-- [Road to Baron's Hed](a-barons-hed.md) — findings 1–4
-- [Other cut or reworked levels](b-other-cut-levels.md) — findings 5–8
-- [Weapons, items and models](e-weapons-animations-models.md) — findings 20–24, 42 and 44
-- [Enemies and characters](enemies-and-characters.md) — findings 17, 19, 22, 24, 33 and 34
-- [Unused dialogue](c-unused-dialogue.md) — findings 9–12
-- [Unused and orphaned scripts](d-unused-scripts.md) — findings 13–19 and 45
-- [Unused textures](textures.md) and the [contact sheet](appendix-b-texture-sheet.md) — finding 43
-- [Colormaps](colormaps.md) — how the texture images in this catalogue were coloured
-- [Headers, dates and development machines](f-headers-dates.md) — findings 25–28
-- [Hints in comments](g-hints-in-comments.md) — findings 29–41
+- [A. The cut "Road to Baron's Hed" level (05) - leftovers in Mysteries of the Sith](a-barons-hed.md) — findings 1–4
+- [B. Traces of other cut or reworked JK levels](b-other-cut-levels.md) — findings 5–8
+- [C. Unused dialogue](c-unused-dialogue.md) — findings 9–12
+- [D. Unused and orphaned scripts](d-unused-scripts.md) — findings 13–19 and 45
+- [E. Weapons, animations and models](e-weapons-animations-models.md) — findings 20–24, 42 and 44
+- [F. Headers, dates and development machines](f-headers-dates.md) — findings 25–28
+- [G. Hints in comments](g-hints-in-comments.md) — findings 29–41
+- [H. Unused textures](textures.md) — finding 43; [contact sheet](appendix-b-texture-sheet.md)
+- [I. Colormaps](colormaps.md) — how the texture images in this catalogue were coloured
 
 A single-file copy of the same text is also on GitHub as [FINDINGS.md](https://github.com/Drumsin/jk-mots-unused-content/blob/main/FINDINGS.md), and each numbered release includes a print-ready PDF.
 

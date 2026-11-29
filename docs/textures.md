@@ -1,10 +1,10 @@
-# Unused textures
+# H. Unused textures
 
 A selection of leftover textures is on the [contact sheet](appendix-b-texture-sheet.md). How those images were coloured — and which matches are confirmed versus best guesses — is on the [Colormaps](colormaps.md) page.
 
-The leftover Katarn farm tractor ([Finding 42](e-weapons-animations-models.md#finding-42)) is on the Weapons, items and models page. The finding below is a set of Katarn farm and house textures that only Mysteries of the Sith still ships.
+The leftover Katarn farm tractor ([Finding 42](e-weapons-animations-models.md#finding-42)) is on the Weapons, animations and models page. The finding below is a set of Katarn farm and house textures that only Mysteries of the Sith still ships.
 
-<p id="finding-42" markdown="1">Finding 42, the little tractor from the Katarn farm, is now in [Weapons, items and models](e-weapons-animations-models.md#finding-42).</p>
+<p id="finding-42" markdown="1">Finding 42, the little tractor from the Katarn farm, is now in [Weapons, animations and models](e-weapons-animations-models.md#finding-42).</p>
 
 <div class="finding-head" markdown="block">
 <span class="game-icons" aria-label="Mysteries of the Sith"><span class="game-icon game-icon--mots" title="Mysteries of the Sith">MotS</span></span>
