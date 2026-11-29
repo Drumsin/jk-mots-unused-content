@@ -10,6 +10,7 @@ copyright: >
   and tell us about it.
   &middot;
   <a href="https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.2/JK_MotS_Unused_Content_Findings_v2.2.pdf">Download PDF (v2.2)</a>
+  <div class="site-disclaimer">Unofficial fan project. Not affiliated with or endorsed by Lucasfilm Ltd. or Disney. Star Wars, Jedi Knight and Mysteries of the Sith are trademarks of Lucasfilm Ltd.</div>
 
 theme:
   name: material
@@ -47,6 +48,7 @@ theme:
     repo: fontawesome/brands/github
 
 extra:
+  generator: false
   version: v2.2
   issues_url: https://github.com/Drumsin/jk-mots-unused-content/issues/new/choose
   pdf_url: https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.2/JK_MotS_Unused_Content_Findings_v2.2.pdf

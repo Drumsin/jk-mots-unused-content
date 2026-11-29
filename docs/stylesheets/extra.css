@@ -256,6 +256,60 @@
   margin: 0 0.4em;
   opacity: 0.7;
 }
+/* Footer colors stay on .md-footer so the banner (which also reads
+   Material's footer CSS variables) is not affected. Prev/next uses the
+   header brown; the meta bar is the darker banner brown. */
+[data-md-color-scheme="default"] .md-footer {
+  --md-footer-bg-color: #3f2a14;
+  --md-footer-bg-color--dark: #1c1610;
+  --md-footer-fg-color: #f6eee2;
+  --md-footer-fg-color--light: #c4b8a0;
+  --md-footer-fg-color--lighter: #c4b8a0;
+  color: var(--md-footer-fg-color);
+  background-color: var(--md-footer-bg-color);
+  border-top: 1px solid rgba(154, 78, 0, 0.45);
+}
+[data-md-color-scheme="slate"] .md-footer {
+  --md-footer-bg-color: #3a2d1e;
+  --md-footer-bg-color--dark: #1c1610;
+  --md-footer-fg-color: #e8d5b8;
+  --md-footer-fg-color--light: #c4b8a0;
+  --md-footer-fg-color--lighter: #c4b8a0;
+  color: var(--md-footer-fg-color);
+  background-color: var(--md-footer-bg-color);
+  border-top: 1px solid rgba(224, 154, 69, 0.6);
+}
+.md-footer-meta {
+  background-color: var(--md-footer-bg-color--dark);
+}
+
+/* Prev/next: cream titles, gold on hover, no Material opacity fade. */
+.md-footer__link,
+.md-footer__link:link,
+.md-footer__link:visited {
+  color: var(--md-footer-fg-color);
+  text-decoration: none;
+  opacity: 1;
+}
+.md-footer__link:hover,
+.md-footer__link:focus-visible {
+  color: #ffb347;
+  opacity: 1;
+}
+.md-footer__link:active {
+  color: #ff8c1a;
+}
+.md-footer__direction {
+  color: var(--md-footer-fg-color--light);
+  opacity: 1;
+}
+
+/* Copyright and social sit on the darker meta bar. Match banner links.
+   Material's "html .md-footer-meta.md-typeset a" needs equal specificity. */
+html .md-footer-meta.md-typeset a,
+html .md-footer-meta.md-typeset a:link,
+.md-copyright a,
+.md-copyright a:link,
 .md-footer-copyright a,
 .md-footer-copyright a:link {
   color: #ffb347;
@@ -264,16 +318,47 @@
   text-decoration-thickness: 1px;
   text-underline-offset: 0.16em;
 }
+html .md-footer-meta.md-typeset a:visited,
+.md-copyright a:visited,
 .md-footer-copyright a:visited {
   color: #c4aee0;
 }
+html .md-footer-meta.md-typeset a:hover,
+html .md-footer-meta.md-typeset a:focus-visible,
+.md-copyright a:hover,
+.md-copyright a:focus-visible,
 .md-footer-copyright a:hover,
 .md-footer-copyright a:focus-visible {
-  color: #ffb347;
+  color: #ffd19a;
   text-decoration-thickness: 2px;
 }
+html .md-footer-meta.md-typeset a:active,
+.md-copyright a:active,
 .md-footer-copyright a:active {
   color: #ff8c1a;
+}
+html .md-footer-meta.md-typeset .md-social a,
+html .md-footer-meta.md-typeset .md-social a:link,
+html .md-footer-meta.md-typeset .md-social a:visited {
+  color: var(--md-footer-fg-color);
+  font-weight: 400;
+  text-decoration: none;
+}
+html .md-footer-meta.md-typeset .md-social a:hover,
+html .md-footer-meta.md-typeset .md-social a:focus-visible {
+  color: #ffb347;
+  text-decoration: none;
+}
+html .md-footer-meta.md-typeset .md-social a:active {
+  color: #ff8c1a;
+}
+
+.site-disclaimer {
+  display: block;
+  margin: 0.45em 0 0;
+  max-width: 46rem;
+  color: #c4b8a0;
+  font-weight: 400;
 }
 
 /* Tables fill the bordered wrapper; hover and stripes span the full row. */
