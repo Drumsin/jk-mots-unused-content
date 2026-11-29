@@ -6,23 +6,19 @@ The same texture can look completely different under two colormaps. A leftover s
 
 ## Confirmed versus best guess
 
-A match is **confirmed** when a shipped level (including MotS in-engine cutscene levels and the hidden S6L1 level) actually loads the texture, and the first world colormap of that level is used to draw it. If several levels load it, the export uses the colormap most of them share.
+A match is **confirmed** when a shipped level (including MotS in-engine cutscene levels and the hidden S6L1 level) actually loads the texture, and the first world colormap of that level is used to draw it. If several levels load it, the catalogue uses the colormap most of them share.
 
-A match is a **best guess** when no level in either game loads the texture. The contact sheet marks those guesses in red with a question mark. Guesses in this catalogue were made in two steps: an automatic pick (the stock colormap that showed the fewest magenta pixels, or the colormap of a close name sibling), and then, for leftovers that still looked wrong, a by-eye check against every stock colormap.
+A match is a **best guess** when no level in either game loads the texture. The contact sheet marks those guesses in red with a question mark.
 
-## How the images were re-exported
+## Why older images looked purple
 
-An earlier export used `dflt.cmp` as a fallback whenever a texture had no level to follow. `dflt.cmp` is a placeholder palette, not a real level look. Under it, many materials collapse to a harsh magenta, which is index 1 in that palette rather than the intended colour.
+Older images of these textures were drawn with `dflt.cmp`, a placeholder palette rather than a real level look. Under it, many materials collapse to a harsh magenta (index 1 in that palette) instead of their intended colours. The images in this catalogue now use each texture's real level colormap, or a best guess where no level loads it.
 
-In November 2026 the materials were re-exported with a small tool, now in this repository as `tools/mat_png_export.py`, that walks each game's levels and follows every material, 3DO, sprite, particle and cog those levels name — including `static.jkl`, multiplayer item files, the MotS cutscene levels in `Resource\VIDEO\CUTSCENES.ZIP`, and hidden S6L1 in `Resource\VIDEO\UNSUPPORTED.ZIP`. It never falls back to `dflt.cmp`.
-
-Working notes from that re-export recorded that the number of badly magenta images dropped from 384 to 38 once textures were matched to a real level colormap. About 440 unused or still-unmatched textures were then rechecked under every stock colormap and picked by eye. About 240 MotS textures remain best guesses because they look nearly identical under every colormap, so the eye cannot honestly prefer one. Those three counts were not independently re-tallied for this page from the original `dflt.cmp` export.
-
-The leftover magenta after the rematch is not always a mistake. Kyle's multiplayer team-colour skins such as `kyt4` are meant to be purple.
+Some magenta is not a mistake. Kyle's multiplayer team-colour skins such as `kyt4` are meant to be purple.
 
 <figure class="finding-figure" markdown="1">
-![Left: 13sky, 13sky04 and kyt4bodf exported with the placeholder dflt.cmp, which turns the skies into flat magenta. Right: the same files after rematching. The skies show real cloud detail (this earlier pass used 01narsh.cmp; the later by-eye pick for 13sky is 12escape.cmp, below). kyt4bodf stays purple, because that is the intended multiplayer team colour.](assets/colormaps/purple-fix-before-after.webp)
-<figcaption>Left: 13sky, 13sky04 and kyt4bodf exported with the placeholder <code>dflt.cmp</code>, which turns the skies into flat magenta. Right: the same files after rematching. The skies show real cloud detail (this earlier pass used <code>01narsh.cmp</code>; the later by-eye pick for 13sky is <code>12escape.cmp</code>, below). <code>kyt4bodf</code> stays purple, because that is the intended multiplayer team colour.</figcaption>
+![Left: 13sky, 13sky04 and kyt4bodf drawn with the placeholder dflt.cmp, which turns the skies into flat magenta. Right: the same files with real level colormaps. The skies show real cloud detail (shown here with 01narsh.cmp; the later by-eye pick for 13sky is 12escape.cmp, below). kyt4bodf stays purple, because that is the intended multiplayer team colour.](assets/colormaps/purple-fix-before-after.webp)
+<figcaption>Left: 13sky, 13sky04 and kyt4bodf drawn with the placeholder <code>dflt.cmp</code>, which turns the skies into flat magenta. Right: the same files with real level colormaps. The skies show real cloud detail (shown here with <code>01narsh.cmp</code>; the later by-eye pick for 13sky is <code>12escape.cmp</code>, below). <code>kyt4bodf</code> stays purple, because that is the intended multiplayer team colour.</figcaption>
 </figure>
 
 <figure class="finding-figure" markdown="1">
