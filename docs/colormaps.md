@@ -20,8 +20,8 @@ Older images of these textures were drawn with `dflt.cmp`, a placeholder palette
 Some magenta is not a mistake. Kyle's multiplayer team-colour skins such as `kyt4` are meant to be purple.
 
 <figure class="finding-figure" markdown="1">
-![Left: 13sky, 13sky04 and kyt4bodf drawn with the placeholder dflt.cmp, which turns the skies into flat magenta. Right: the same files with real level colormaps. The skies show real cloud detail (shown here with 01narsh.cmp; the later by-eye pick for 13sky is 12escape.cmp, below). kyt4bodf stays purple, because that is the intended multiplayer team colour.](assets/colormaps/purple-fix-before-after.webp)
-<figcaption>Left: 13sky, 13sky04 and kyt4bodf drawn with the placeholder <code>dflt.cmp</code>, which turns the skies into flat magenta. Right: the same files with real level colormaps. The skies show real cloud detail (shown here with <code>01narsh.cmp</code>; the later by-eye pick for 13sky is <code>12escape.cmp</code>, below). <code>kyt4bodf</code> stays purple, because that is the intended multiplayer team colour.</figcaption>
+![Left: 13sky, 13sky04 and kyt4bodf drawn with the placeholder dflt.cmp, which turns the skies into flat magenta. Right: the skies redrawn with 12escape.cmp as pink-violet clouds, the pick for 13sky. kyt4bodf, drawn with its real level colormap, stays purple, because that is the intended multiplayer team colour.](assets/colormaps/purple-fix-before-after.webp)
+<figcaption>Left: 13sky, 13sky04 and kyt4bodf drawn with the placeholder <code>dflt.cmp</code>, which turns the skies into flat magenta. Right: the skies redrawn with <code>12escape.cmp</code> as pink-violet clouds, the pick for 13sky. <code>kyt4bodf</code>, drawn with its real level colormap, stays purple, because that is the intended multiplayer team colour.</figcaption>
 </figure>
 
 <figure class="finding-figure" markdown="1">
