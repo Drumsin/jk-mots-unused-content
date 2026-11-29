@@ -1,4 +1,4 @@
-# Change log
+# Appendix G. Change log
 
 ## v1.0
 
@@ -97,3 +97,7 @@ A pass through the catalogue for repeated information and figures that showed th
 - Figures keep their original white backgrounds and plain labels, so they stay readable if the site theme changes.
 - The reserved-slots colormap chart is the original version.
 - This release also includes the earlier site cleanup and colormap corrections already described above.
+
+## Site navigation: lettered chapters restored (preview, not a numbered findings release)
+
+The sidebar is back to the earlier convention: a flat, lettered list of findings (A–I) and appendices (A–G), with no topic groups or landing pages. [H. Unused textures](textures.md) and [I. Colormaps](colormaps.md) keep their current homes and finding numbers. The short Enemies and characters link list is gone; those findings stay in the chapters where they are written.

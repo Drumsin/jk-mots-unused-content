@@ -1,4 +1,4 @@
-# Colormaps
+# I. Colormaps
 
 Jedi Knight and Mysteries of the Sith do not store a texture as a full-colour picture. Most materials (`.mat` files) are a grid of palette indexes: each pixel is a number from 0 to 255. A **colormap** (`.cmp`) is the 256-colour palette a level uses to turn those numbers into actual colours, plus lighting tables the engine uses as the scene gets darker.
 
