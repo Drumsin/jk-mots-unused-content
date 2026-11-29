@@ -818,8 +818,10 @@ html .md-footer-meta.md-typeset .md-social a:active {
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
 }
 
-/* Framed statue header logo: 96px 2x asset, shown at 2.4rem (48px).
-   Smooth scaling — the pixel icon is only used for favicons. */
+/* Framed statue header logo: 96px 2x asset, shown at 1.6rem (32px)
+   inside the existing 2.4rem (48px) header row, leaving 8px of
+   padding above and below. Do not grow the header. The pixel icon
+   is only used for favicons. */
 .md-header__button.md-logo,
 .md-nav__button.md-logo {
   display: inline-flex;
@@ -827,14 +829,14 @@ html .md-footer-meta.md-typeset .md-social a:active {
   justify-content: center;
   padding: 0;
   margin: 0 0.45rem 0 0.2rem;
-  width: 2.4rem;
+  width: 1.6rem;
   height: 2.4rem;
 }
 .md-header__button.md-logo img,
 .md-nav__button.md-logo img {
   display: block;
-  width: 2.4rem;
-  height: 2.4rem;
+  width: 1.6rem;
+  height: 1.6rem;
 }
 /* Keep the header logo visible next to the title on small screens.
    Material hides it under 76.234375em in favour of the drawer logo. */
