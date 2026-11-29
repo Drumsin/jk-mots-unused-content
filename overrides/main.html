@@ -9,3 +9,19 @@
     <a href="{{ config.extra.pdf_url }}">Download PDF ({{ config.extra.version }})</a>
   </span>
 {% endblock %}
+
+{% block header %}
+  {{ super() }}
+  {% if page and page.is_homepage %}
+  <div class="jk-hero">
+    <img
+      class="jk-hero__art"
+      src="{{ 'assets/theme/bkmain-hero.webp' | url }}"
+      width="1920"
+      height="690"
+      alt="Star Wars Jedi Knight main menu background"
+    >
+    <div class="jk-hero__rule" aria-hidden="true"></div>
+  </div>
+  {% endif %}
+{% endblock %}

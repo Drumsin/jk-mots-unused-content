@@ -767,3 +767,128 @@ html .md-footer-meta.md-typeset .md-social a:active {
   gap: 0.4rem 0.5rem;
   margin: 0.35rem 0 0.85rem 0;
 }
+
+/* ------------------------------------------------------------------
+   JK menu-art theme
+   Stock UI from Resource/Res1hi.gob:
+     ui/bm/bkmain.bm      hero + header strip
+     ui/bm/bkdialog.bm    page texture wash
+     ui/bm/up320.bm       gold rule under the home hero (tiled span)
+   Colors sampled from those BM palettes and Resource/Res2.gob
+   misc/cmp/uicolormap.cmp (MotS JKMRES.GOO uicolormap.cmp checked
+   for the lavender family; browns/oranges come from bkmain / JK UI):
+     #ff9025  bkmain / uicolormap idx 250  (game orange)
+     #cd6500  bkmain idx 244               (deep orange / rules)
+     #af5700  uicolormap idx 13            (rust edge)
+     #2d120d  bkmain idx 113               (header rust)
+     #1c0b07  bkmain idx 85                (hero ink)
+     #f3eedd  bkmain idx 31                (cream chrome)
+     #331707  uicolormap idx 159           (frame outer)
+     #732700  uicolormap idx 126           (frame inner)
+   ------------------------------------------------------------------ */
+
+/* Sticky header: darkened rust from bkmain, cream chrome in both schemes.
+   Selectors beat the earlier slate-only .md-header color rules. */
+.md-header,
+[data-md-color-scheme="default"] .md-header,
+[data-md-color-scheme="slate"] .md-header {
+  background-color: #2d120d;
+  background-image:
+    linear-gradient(rgba(28, 11, 7, 0.42), rgba(28, 11, 7, 0.5)),
+    url("../assets/theme/bkmain-header.webp");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 2px solid #cd6500;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+.md-header .md-header__button,
+.md-header .md-source,
+.md-header .md-source__repository,
+.md-header .md-search__input,
+.md-header .md-search__input + .md-search__icon,
+.md-header .md-search__input::placeholder {
+  color: #f3eedd;
+}
+.md-header .md-search__form {
+  background-color: rgba(28, 11, 7, 0.55);
+}
+[data-md-color-scheme="default"] .md-header__topic,
+[data-md-color-scheme="slate"] .md-header__topic {
+  color: #f3eedd;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
+}
+
+/* Home hero: the official main-menu art, wordmark at the top. */
+.jk-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  height: clamp(200px, 30vw, 340px);
+  background-color: #1c0b07;
+  border-bottom: none;
+}
+.jk-hero__art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  pointer-events: none;
+}
+.jk-hero__rule {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 17px;
+  background-color: #ecb200; /* bkmain.bm / bar fill, idx 251 */
+  background-image: url("../assets/theme/up320-tile.png");
+  background-repeat: repeat-x;
+  background-position: center bottom;
+  background-size: auto 17px;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  pointer-events: none;
+}
+
+/* Faint dialog-panel texture behind the page; content stays a solid field. */
+[data-md-color-scheme="default"] body {
+  background-color: #faf8f6;
+  background-image: url("../assets/theme/bkdialog-wash.webp");
+  background-repeat: repeat;
+  background-size: 414px auto;
+}
+[data-md-color-scheme="slate"] body {
+  background-color: #161410;
+  background-image: url("../assets/theme/bkdialog-dark.webp");
+  background-repeat: repeat;
+  background-size: 414px auto;
+}
+
+/* Sidebars and content sit on a nearly-opaque panel so type stays readable
+   over the wash. A light rust edge nods at the in-game dialog frame. */
+.md-sidebar__scrollwrap,
+.md-content__inner {
+  border-radius: 2px;
+}
+[data-md-color-scheme="default"] .md-content__inner {
+  background-color: rgba(250, 248, 246, 0.9);
+  padding-left: 0.7rem;
+  padding-right: 0.7rem;
+}
+[data-md-color-scheme="slate"] .md-content__inner {
+  background-color: rgba(23, 19, 16, 0.92);
+  padding-left: 0.7rem;
+  padding-right: 0.7rem;
+}
+
+/* Finding images get a thin JK-orange frame, like bkdialog's border. */
+.md-typeset figure.finding-figure a.glightbox,
+.md-typeset figure.finding-figure img {
+  box-shadow:
+    0 0 0 1px #732700,
+    0 0 0 3px #cd6500,
+    0 0 0 4px #331707;
+}
+
+/* Don't let the home H1 compete with the menu wordmark; keep the rule. */
