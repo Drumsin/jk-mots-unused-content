@@ -17,12 +17,13 @@ Older images of these textures were drawn with `dflt.cmp`, a placeholder palette
 !!! tip "Get the tool"
     The Python script used to make these images is free to use: [`mat_png_export.py` on GitHub](https://github.com/Drumsin/jk-mots-unused-content/blob/main/tools/mat_png_export.py) ([how to run it](https://github.com/Drumsin/jk-mots-unused-content/blob/main/tools/README-mat_png_export.md)).
 
-Some magenta is not a mistake. Kyle's multiplayer team-colour skins such as `kyt4` are meant to be purple.
-
 <figure class="finding-figure" markdown="1">
-![Left: 13sky, 13sky04 and kyt4bodf drawn with the placeholder dflt.cmp, which turns the skies into flat magenta. Right: the skies redrawn with 12escape.cmp as pink-violet clouds, the pick for 13sky. kyt4bodf, drawn with its real level colormap, stays purple, because that is the intended multiplayer team colour.](assets/colormaps/purple-fix-before-after.webp)
-<figcaption>Left: 13sky, 13sky04 and kyt4bodf drawn with the placeholder <code>dflt.cmp</code>, which turns the skies into flat magenta. Right: the skies redrawn with <code>12escape.cmp</code> as pink-violet clouds, the pick for 13sky. <code>kyt4bodf</code>, drawn with its real level colormap, stays purple, because that is the intended multiplayer team colour.</figcaption>
+![Left: 13sky and 13sky04 drawn with the placeholder dflt.cmp, which turns the skies into flat magenta. Right: the same skies redrawn with 12escape.cmp as pink-violet clouds, the pick for 13sky.](assets/colormaps/purple-fix-before-after.webp)
+<figcaption>Left: 13sky and 13sky04 drawn with the placeholder <code>dflt.cmp</code>, which turns the skies into flat magenta. Right: the same skies redrawn with <code>12escape.cmp</code> as pink-violet clouds, the pick for 13sky.</figcaption>
 </figure>
+
+!!! tip "Still purple with the right palette?"
+    It's worth checking what a texture is for before "fixing" it. Multiplayer team-colour skins such as `kyt4bodf` are purple on purpose.
 
 <figure class="finding-figure" markdown="1">
 ![Palette strips comparing JK dflt.cmp, JK 12escape.cmp, JK 01narsh.cmp, MotS dflt.cmp and MotS 01narsh.cmp.](assets/colormaps/palette-dflt-compare.webp)
