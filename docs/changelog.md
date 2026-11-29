@@ -74,3 +74,9 @@ A pass through the catalogue for repeated information and figures that showed th
 - Finding 3's sky comparison dropped the `10cargo.cmp` panel, which looked like the `04farm.cmp` result, and keeps the contrasting `01narsh.cmp` panel. Finding 5's swatch now shows only `13wcanw2`, the leftover wall that was not already visible on the models above it.
 - The short "S6L1 and M4escape" section was folded into the 13sky section; the old `#s6l1-and-m4escape` address still works. Prose that only restated the reserved-slots chart was cut.
 - [Appendix A](appendix-a-unreferenced-lists.md) now keeps its counts and points at [Data Files](data-files.md) instead of listing the same tables again. The home-page intro and "About this document" were merged. Finding 23 now points at Finding 44 instead of the old "section I" page. [Appendix F](appendix-f-cross-game-check.md) footnotes the old sab0 "used in both games" row. [Appendix E](appendix-e-credits.md) points at this change log instead of the Appendix G stub.
+
+## Site header, subpage banners, and tables of contents (preview, not a numbered findings release)
+
+- The header now uses the hooded-statue pixel logo, with matching tab and home-screen icons.
+- Subpages show a shorter strip of the unused-content banner; the home page keeps the taller banner.
+- Pointer stubs that only send readers to a finding's real page (for example Scripts `#finding-44`) are no longer headings, so they do not appear in the table of contents. Finding numbers are unchanged. Old anchors still work.

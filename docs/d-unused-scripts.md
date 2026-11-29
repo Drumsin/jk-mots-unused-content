@@ -215,12 +215,7 @@ S6L1 defines a darkkyle template (kk.3do, 20,000 health) and JKMRES ships 61dark
 <figcaption>kk.3do (Dark Kyle)</figcaption>
 </figure>
 
-<div class="finding-head" markdown="block">
-<span class="game-icons" aria-label="Jedi Knight"><span class="game-icon game-icon--jk" title="Jedi Knight">JK</span></span>
-## 44. An unfinished saber throw in Jedi Knight {#finding-44}
-</div>
-
-This finding is now in [Weapons, items and models](e-weapons-animations-models.md#finding-44).
+<p id="finding-44" markdown="1">Finding 44, an unfinished saber throw in Jedi Knight, is now in [Weapons, items and models](e-weapons-animations-models.md#finding-44).</p>
 
 <div class="finding-head" markdown="block">
 <span class="game-icons" aria-label="Mysteries of the Sith"><span class="game-icon game-icon--mots" title="Mysteries of the Sith">MotS</span></span>

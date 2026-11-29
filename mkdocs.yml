@@ -16,6 +16,7 @@ theme:
   name: material
   custom_dir: overrides
   language: en
+  logo: assets/theme/logo.png
   favicon: assets/theme/favicon.png
   font:
     text: Source Serif 4
