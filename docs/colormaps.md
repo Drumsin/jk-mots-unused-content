@@ -14,6 +14,9 @@ A match is a **best guess** when no level in either game loads the texture. The 
 
 Older images of these textures were drawn with `dflt.cmp`, a placeholder palette rather than a real level look. Under it, many materials collapse to a harsh magenta (index 1 in that palette) instead of their intended colours. The images in this catalogue now use each texture's real level colormap, or a best guess where no level loads it.
 
+!!! tip "Get the tool"
+    The Python script used to make these images is free to use: [`mat_png_export.py` on GitHub](https://github.com/Drumsin/jk-mots-unused-content/blob/main/tools/mat_png_export.py) ([how to run it](https://github.com/Drumsin/jk-mots-unused-content/blob/main/tools/README-mat_png_export.md)).
+
 Some magenta is not a mistake. Kyle's multiplayer team-colour skins such as `kyt4` are meant to be purple.
 
 <figure class="finding-figure" markdown="1">
