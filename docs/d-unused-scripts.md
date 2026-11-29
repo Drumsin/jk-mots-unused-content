@@ -220,57 +220,7 @@ S6L1 defines a darkkyle template (kk.3do, 20,000 health) and JKMRES ships 61dark
 ## 44. An unfinished saber throw in Jedi Knight {#finding-44}
 </div>
 
-<p class="finding-rating">
-<span class="finding-rating__label">Rating:</span>
-<span class="rating-pill rating-pill--partly"><svg class="rating-pill__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 2a8 8 0 0 1 8 8 8 8 0 0 1-8 8z"/></svg>Partly known</span>
-</p>
-
-<p class="finding-added">Added in v2.2.</p>
-
-| Game | Archive | Internal path / files |
-|---|---|---|
-| JK | Resource\Res2.gob | 3do\sab0.3do, 3do\mat\sabvbld.mat, 3do\key\sab0.key |
-| JK | Episode\JK1.GOB (and most other JK levels) | template +force_saber (model3d=sab0.3do); no cog fires it |
-
-`sab0.3do` is a lightsaber with a solid bright-green blade. The blade mesh uses `SABVBLD.MAT`, whose pixels are all palette index 1: pure green (0, 255, 0) in every JK colormap. Ordinary sabers in JK have no blade model, because the game draws the blade in the engine. A matching spin animation, `sab0.key` (8 frames at 15 fps, from the same Sab0 project), is referenced by no puppet, cog or level.
-
-Almost every JK level still lists a `+force_saber` template that uses this model, but no JK cog ever calls `FireProjectile` or `CreateThing` on it, and JK has no saber-throw inventory power. Mysteries of the Sith later shipped a working saber throw (`force_saberthrow.cog`, with later models such as `sab0gree`). The green-shaft model was the experimental JK version of that idea.
-
-This was easy to miss, and an earlier version of this document wrongly removed `sab0.3do` from the unused list because every JK level names it (see Finding 23 and Appendix F). Being listed in a level template is not the same as being fired. Cogking, a developer on the original game who helped create the COG scripting language, confirmed that the developers were experimenting with a saber throw; the green-shaft model turned up while re-checking this document's asset lists.
-
-**Evidence**
-
-```
-sab0.3do: saber model with a solid blade mesh; material SABVBLD.MAT is 8-bit, all pixels palette index 1 (pure green in every JK colormap)
-sab0.key: 8 frames, 15 fps, from the same Sab0.prj; unreferenced
-+force_saber appears in almost every JK JKL; no JK cog fires it; JK items.dat has no f_saberthrow
-MotS ships force_saberthrow.cog and later saber-throw models (sab0gree and related)
-```
-
-**Sources**
-
-- Cogking, a developer on the original game who helped create the COG scripting language, confirmed that the developers were experimenting with a saber throw.
-- The green-shaft model (sab0.3do in Res2.gob) turned up while re-checking this document's asset lists.
-
-<figure class="finding-figure" markdown="1">
-![sab0.3do, the unused JK saber-throw model with its solid green blade (colormap JK 01narsh)](renders/sab0.png)
-<figcaption>sab0.3do, the unused JK saber-throw model with its solid green blade (colormap JK 01narsh)</figcaption>
-</figure>
-
-<figure class="finding-figure" markdown="1">
-![sab0.3do with sab0.key: the unused throw spin (all eight frames overlaid, then each frame in order)](renders/sab0_spin.png)
-<figcaption>sab0.3do with sab0.key: the unused throw spin (all eight frames overlaid, then each frame in order)</figcaption>
-</figure>
-
-<figure class="finding-figure" markdown="1">
-![sabg.3do, a normal JK in-hand saber grip with no blade mesh (the game draws the blade in the engine)](renders/sabg.png)
-<figcaption>sabg.3do, a normal JK in-hand saber grip with no blade mesh (the game draws the blade in the engine)</figcaption>
-</figure>
-
-<figure class="finding-figure" markdown="1">
-![MotS sab0gree.3do, the later shipped saber-throw model, for comparison](renders/sab0gree.png)
-<figcaption>MotS sab0gree.3do, the later shipped saber-throw model, for comparison</figcaption>
-</figure>
+This finding is now in [Weapons, items and models](e-weapons-animations-models.md#finding-44).
 
 <div class="finding-head" markdown="block">
 <span class="game-icons" aria-label="Mysteries of the Sith"><span class="game-icon game-icon--mots" title="Mysteries of the Sith">MotS</span></span>

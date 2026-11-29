@@ -174,7 +174,7 @@ roadblk.3do:  # MODEL 'Roadblk2.3do' created from '...\LevelSpecific\05stuff\Roa
 | MotS | Resource\JKMRES.GOO | mat\05wsky01.mat, mat\05wsky02.mat |
 | JK | Resource\Res2.gob | misc\cmp\04farm.cmp |
 
-05wsky01/02 are 8-bit textures, so they need a colormap, and no level loads them. Community modder KnightCop's document lists them as "NO CMP". Shown through JK's 04farm.cmp (the colormap of level 4, the escape from Kyle's family house, the level just before the cut 05 slot), they come out as a clean blue sky with white clouds. 10cargo.cmp gives a similar result. The other 05 textures (road, walls, grass) also look natural under 04farm.cmp.
+05wsky01/02 are 8-bit textures, so they need a colormap, and no level loads them. Community modder KnightCop's document lists them as "NO CMP". Shown through JK's 04farm.cmp (the colormap of level 4, the escape from Kyle's family house, the level just before the cut 05 slot), they come out as a clean blue sky with white clouds. The other 05 textures (road, walls, grass) also look natural under 04farm.cmp. MotS 01narsh.cmp, shown for contrast, turns the same sky rust-brown.
 
 Period screenshots of the level support this. The magazine shots collected in KnightCop's document (PC Games, April 1997; Computer and Videogames, August 1997; PC Zone issue 51, June 1997) show the bike chase under a blue daytime sky with white clouds, which is what these two textures look like under 04farm.cmp.
 
@@ -192,8 +192,8 @@ Community modder KnightCop PDF: "05wsky01.mat - NO CMP - Droid Works Version hea
 - No earlier source found pairing these textures with a colormap.
 
 <figure class="finding-figure" markdown="1">
-![05wsky01/02 under JK 04farm.cmp and 10cargo.cmp, with MotS 01narsh.cmp for comparison](renders/swatch_05sky.png)
-<figcaption>05wsky01/02 under JK 04farm.cmp and 10cargo.cmp, with MotS 01narsh.cmp for comparison</figcaption>
+![05wsky01 and 05wsky02 under JK 04farm.cmp, with 05wsky01 under MotS 01narsh.cmp for contrast](renders/swatch_05sky.png)
+<figcaption>05wsky01 and 05wsky02 under JK <code>04farm.cmp</code>, with 05wsky01 under MotS <code>01narsh.cmp</code> for contrast. <code>01narsh.cmp</code> turns the same sky rust-brown.</figcaption>
 </figure>
 
 <div class="finding-head" markdown="block">

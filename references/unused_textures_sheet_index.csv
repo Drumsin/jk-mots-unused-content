@@ -20,7 +20,7 @@ mots,13fwat2.mat,level 13 water,unreferenced,mots/01narsh.cmp,sibling 13f*,128,1
 mots,13car4.mat,level 13 13car,unreferenced,mots/01narsh.cmp,sibling 13car*,256,256,8,1
 mots,13wdrok1.mat,level 13 rock,unreferenced,mots/01narsh.cmp,sibling 13w*,256,256,8,1
 mots,zpip8.mat,13pipes zpip.3do,ref_only_by_unused,mots/01narsh.cmp,best fit (least magenta),256,64,8,1
-mots,16world.mat,16world.3do,ref_only_by_unused,mots/10cargo.cmp,sibling 16w*,256,256,8,1
+mots,16world.mat,16world.3do,ref_only_by_unused,jk/04farm.cmp,by eye,256,256,8,1
 mots,16spir3b.mat,16spir.3do,ref_only_by_unused,jk/16fall.cmp,previous export,128,64,8,1
 mots,b_wings.mat,winged beast 8b.3do,ref_only_by_unused,mots/01narsh.cmp,best fit (least magenta),128,128,8,1
 mots,b_face.mat,winged beast,ref_only_by_unused,mots/01narsh.cmp,best fit (least magenta),64,64,8,1

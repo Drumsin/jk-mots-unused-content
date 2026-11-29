@@ -62,3 +62,15 @@ The web catalogue's sidebar is now organised by topic rather than by the version
 
 Old addresses such as `h-community-feedback/` and `i-added-in-v22/` still resolve, with the original `#finding-…` anchors, and point at the new pages. Version history stays here. A new [Colormaps](colormaps.md) page records how the texture images in this catalogue were coloured.
 
+## Site cleanup: drop repeated findings and figures that do not teach (preview, not a numbered findings release)
+
+A pass through the catalogue for repeated information and figures that showed the same thing twice, the same concern as the kyt4bodf row on the Colormaps page. What changed:
+
+- Finding 42 (the Katarn farm tractor) now appears only on [Weapons, items and models](e-weapons-animations-models.md#finding-42). The [Unused textures](textures.md#finding-42) page keeps the old anchor and points there.
+- Finding 44 (the unfinished saber throw) now appears only on [Weapons, items and models](e-weapons-animations-models.md#finding-44). The [Scripts](d-unused-scripts.md#finding-44) page keeps the old anchor and points there.
+- The Colormaps before/after and the 13sky family grid are now one figure: a `dflt.cmp` row was added to the grid, and the separate before/after was dropped. The [Why older images looked purple](colormaps.md#why-older-images-looked-purple) heading still lands on that figure. The "Still purple with the right palette?" tip is unchanged.
+- Finding 7's swatch and the unused-texture contact sheet now show `16world.mat` with `04farm.cmp`, the same palette as the corrected render, instead of the snowy `10cargo.cmp` guess.
+- The placeholder-palette strips now show one `dflt.cmp` and two real palettes, not a second identical `dflt` or `01narsh` strip. The stock-palette sheets were merged into one figure that marks the shared palettes once and flags unused MotS `01narsh2.cmp` and `41escort.cmp`.
+- Finding 3's sky comparison dropped the `10cargo.cmp` panel, which looked like the `04farm.cmp` result, and keeps the contrasting `01narsh.cmp` panel. Finding 5's swatch now shows only `13wcanw2`, the leftover wall that was not already visible on the models above it.
+- The short "S6L1 and M4escape" section was folded into the 13sky section; the old `#s6l1-and-m4escape` address still works. Prose that only restated the reserved-slots chart was cut.
+- [Appendix A](appendix-a-unreferenced-lists.md) now keeps its counts and points at [Data Files](data-files.md) instead of listing the same tables again. The home-page intro and "About this document" were merged. Finding 23 now points at Finding 44 instead of the old "section I" page. [Appendix F](appendix-f-cross-game-check.md) footnotes the old sab0 "used in both games" row. [Appendix E](appendix-e-credits.md) points at this change log instead of the Appendix G stub.

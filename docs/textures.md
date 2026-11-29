@@ -2,49 +2,14 @@
 
 A selection of leftover textures is on the [contact sheet](appendix-b-texture-sheet.md). How those images were coloured — and which matches are confirmed versus best guesses — is on the [Colormaps](colormaps.md) page.
 
-The finding below is a set of Katarn farm and house textures that only Mysteries of the Sith still ships.
+The leftover Katarn farm tractor ([Finding 42](e-weapons-animations-models.md#finding-42)) is on the Weapons, items and models page. The finding below is a set of Katarn farm and house textures that only Mysteries of the Sith still ships.
 
 <div class="finding-head" markdown="block">
 <span class="game-icons" aria-label="Mysteries of the Sith"><span class="game-icon game-icon--mots" title="Mysteries of the Sith">MotS</span></span>
 ## 42. 03trcr.3do: the little tractor from the Katarn farm {#finding-42}
 </div>
 
-<p class="finding-rating">
-<span class="finding-rating__label">Rating:</span>
-<span class="rating-pill rating-pill--partly"><svg class="rating-pill__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 2a8 8 0 0 1 8 8 8 8 0 0 1-8 8z"/></svg>Partly known</span>
-</p>
-
-<p class="finding-added">Added after community feedback in v2.0.</p>
-
-| Game | Archive | Internal path / files |
-|---|---|---|
-| MotS | Resource\JKMRES.GOO | 3do\03trcr.3do; 3do\mat\03trcrww.mat, 03trcrar.mat, 03trcrtp.mat, 03trcrsd.mat, 03trcrtd.mat |
-
-Community modder KnightCop pointed out a small tractor model that the first version of this document did not describe. It is 03trcr.3do ("trcr" = tractor): a boxy rust-orange body on two big hexagonal wheels, with a long perforated boom. It is one mesh with 115 vertices and five textures of its own.
-
-The 03 prefix is JK level 3 (03katarn, the Katarn farm), and the header says it was exported from `Environment\Tractor3` in the JK data folder with exporter ver2.31, one of the earliest versions in the data. The mesh inside is named 04trcr, so it may have been meant for level 4 (04escapehouse) at some point. "Tractor3" suggests there were earlier versions.
-
-JK does not ship this model or its textures at all. MotS ships them in JKMRES.GOO, but nothing loads them: the name (with and without the extension, and as a substring) appears in no level of either game (single player, multiplayer, CTF, Kill the Fool, cutscene levels, S6L1), no template, cog, puppet, sound set, particle or sprite file, and there is no identical copy under another name. Its five textures are used only by this model.
-
-Why it was missed: it was in [mots_unreferenced_assets.csv](https://github.com/Drumsin/jk-mots-unused-content/blob/main/references/mots_unreferenced_assets.csv) ([download](https://github.com/Drumsin/jk-mots-unused-content/raw/main/references/mots_unreferenced_assets.csv)) from the start, but it was not picked for a write-up.
-
-**Evidence**
-
-```
-03trcr.3do:1  # MODEL '03TRCR.3do' created from 'D:\Jedi\Products\JK\Data\3DO\Environment\Tractor3\03TRCR.prj in VISUAL mode with ver2.31.'
-MATERIALS 5:  03TRCRWW.MAT  03TRCRAR.MAT  03TRCRTP.MAT  03TRCRSD.MAT  03TRCRTD.MAT
-MESH 0  NAME 04trcr  VERTICES 115
-References in JK and MotS (code, comments, substrings): none outside the model itself
-```
-
-**Sources**
-
-- Pointed out by community modder KnightCop. No published note naming the file was found.
-
-<figure class="finding-figure" markdown="1">
-![03trcr.3do with its own textures (colormap 20val.cmp is a best guess; closest match to community modder KnightCop's screenshot. 03house.cmp, which JK level 3 uses with the other 03 textures, makes the rust too dark)](renders/03trcr.png)
-<figcaption>03trcr.3do with its own textures (colormap 20val.cmp is a best guess; closest match to community modder KnightCop's screenshot. 03house.cmp, which JK level 3 uses with the other 03 textures, makes the rust too dark)</figcaption>
-</figure>
+This finding is now in [Weapons, items and models](e-weapons-animations-models.md#finding-42).
 
 <div class="finding-head" markdown="block">
 <span class="game-icons" aria-label="Mysteries of the Sith"><span class="game-icon game-icon--mots" title="Mysteries of the Sith">MotS</span></span>

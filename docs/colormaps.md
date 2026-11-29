@@ -10,44 +10,35 @@ A match is **confirmed** when a shipped level (including MotS in-engine cutscene
 
 A match is a **best guess** when no level in either game loads the texture. The contact sheet marks those guesses in red with a question mark.
 
-## Why older images looked purple
+## Why older images looked purple {#why-older-images-looked-purple}
 
 Older images of these textures were drawn with `dflt.cmp`, a placeholder palette rather than a real level look. Under it, many materials collapse to a harsh magenta (index 1 in that palette) instead of their intended colours. The images in this catalogue now use each texture's real level colormap, or a best guess where no level loads it.
 
 !!! tip "Get the tool"
     The Python script used to make these images is free to use: [`mat_png_export.py` on GitHub](https://github.com/Drumsin/jk-mots-unused-content/blob/main/tools/mat_png_export.py) ([how to run it](https://github.com/Drumsin/jk-mots-unused-content/blob/main/tools/README-mat_png_export.md)).
 
-<figure class="finding-figure" markdown="1">
-![Left: 13sky and 13sky04 drawn with the placeholder dflt.cmp, which turns the skies into flat magenta. Right: the same skies redrawn with 12escape.cmp as pink-violet clouds, the pick for 13sky.](assets/colormaps/purple-fix-before-after.webp)
-<figcaption>Left: 13sky and 13sky04 drawn with the placeholder <code>dflt.cmp</code>, which turns the skies into flat magenta. Right: the same skies redrawn with <code>12escape.cmp</code> as pink-violet clouds, the pick for 13sky.</figcaption>
-</figure>
-
 !!! tip "Still purple with the right palette?"
     It's worth checking what a texture is for before "fixing" it. Multiplayer team-colour skins such as `kyt4bodf` are purple on purpose.
 
 <figure class="finding-figure" markdown="1">
-![Palette strips comparing JK dflt.cmp, JK 12escape.cmp, JK 01narsh.cmp, MotS dflt.cmp and MotS 01narsh.cmp.](assets/colormaps/palette-dflt-compare.webp)
-<figcaption>The placeholder <code>dflt.cmp</code> palettes next to real level palettes. A long run of bright magenta in <code>dflt.cmp</code> is why unmatched textures used to come out purple.</figcaption>
+![The leftover 13sky set and the real level-12 skies under four colormaps. Top row, the placeholder dflt.cmp: many cells collapse to flat magenta, which is why older images looked purple. Second row, 12escape.cmp: a coherent pink-violet cloud family, with 12sky and 12sky3 matching the leftover 13sky set. Third row, m4escape.cmp: purple-orange, patchy on 13sky04 and 13sky07. Bottom row, 10cargo.cmp: pale blue with magenta holes in several 13sky cells.](assets/colormaps/13sky-compare.webp)
+<figcaption>The leftover 13sky set and the real level-12 skies under four colormaps. Top: the placeholder <code>dflt.cmp</code>, which is why older images looked purple — many of these skies collapse to flat magenta. Second: Jedi Knight <code>12escape.cmp</code>, the best fit, a coherent pink-violet family that matches <code>12sky</code> / <code>12sky3</code>. Third: MotS <code>m4escape.cmp</code>, the runner-up, purple-orange and patchy on <code>13sky04</code> and <code>13sky07</code>. Bottom: <code>10cargo.cmp</code>, which is the wrong sky entirely.</figcaption>
+</figure>
+
+<figure class="finding-figure" markdown="1">
+![Palette strips comparing dflt.cmp, 12escape.cmp and 01narsh.cmp.](assets/colormaps/palette-dflt-compare.webp)
+<figcaption>The placeholder <code>dflt.cmp</code> next to two real level palettes. A long run of bright magenta in <code>dflt.cmp</code> is why unmatched textures used to come out purple. Jedi Knight and Mysteries of the Sith share the same 256 colours in <code>dflt.cmp</code> and in <code>01narsh.cmp</code>, so only one of each is shown.</figcaption>
 </figure>
 
 ## The 13sky textures {#the-13sky-textures}
 
 MotS ships six unused sky materials — `13sky`, `13sky02`, `13sky04`, `13sky05`, `13sky06` and `13sky07` — in `Resource\JKMRES.GOO`. No shipped level in either game loads them. The `13` prefix is the cut Jedi Knight level 13 (the Moldy Crow / Ruusan chapter; see [Finding 6](b-other-cut-levels.md#finding-6)).
 
-They were compared under every stock colormap. The best fit is Jedi Knight's `12escape.cmp`, the colormap of the preceding level 12 (Escape the Cargo Ship). Under it, all six read as one pink-violet cloud family, and they match `12sky` and `12sky3`, the real skies of `12escape.jkl`. The runner-up is MotS `m4escape.cmp`, which gives a purple-orange look and goes patchy on `13sky04` and `13sky05` (and, in the sheet below, `13sky07`). Other palettes, such as `10cargo.cmp`, punch holes in the clouds.
+They were compared under every stock colormap. The best fit is Jedi Knight's `12escape.cmp`, the colormap of the preceding level 12 (Escape the Cargo Ship). Under it, all six read as one pink-violet cloud family, and they match `12sky` and `12sky3`, the real skies of `12escape.jkl`. The runner-up is MotS `m4escape.cmp`, which gives a purple-orange look and goes patchy on `13sky04` and `13sky05` (and, in the figure above, `13sky07`). Other palettes, such as `10cargo.cmp`, punch holes in the clouds. That comparison is in the figure in [Why older images looked purple](#why-older-images-looked-purple).
 
 That pick is still a **best guess**: no level file names these materials. It is a strong guess, because the six textures only hang together as one sky under the level-12 palette, and they likely belonged to the cut level-13 sky.
 
-<figure class="finding-figure" markdown="1">
-![A grid of 13sky and 12sky textures under three colormaps. Top row, 12escape.cmp: a coherent pink-violet cloud family, with 12sky and 12sky3 matching the leftover 13sky set. Middle row, m4escape.cmp: purple-orange, patchy on 13sky04 and 13sky07. Bottom row, 10cargo.cmp: pale blue with magenta holes in several 13sky cells.](assets/colormaps/13sky-compare.webp)
-<figcaption>13sky and the real level-12 skies under three colormaps. Top: <code>12escape.cmp</code>, the best fit — a coherent pink-violet family that matches <code>12sky</code> / <code>12sky3</code>. Middle: MotS <code>m4escape.cmp</code>, the runner-up, purple-orange and patchy on <code>13sky04</code> and <code>13sky07</code>. Bottom: <code>10cargo.cmp</code>, which is the wrong sky entirely.</figcaption>
-</figure>
-
-## S6L1 and M4escape {#s6l1-and-m4escape}
-
-The hidden MotS level `S6L1.jkl` sits loose inside `Resource\VIDEO\UNSUPPORTED.ZIP`, not in the episode. Its world colormap list is `M4escape.cmp` first, then `01narsh.cmp`. The level also lists the sky material `m4sky4.mat`. Dark Kyle in that level is [Finding 19](d-unused-scripts.md#finding-19).
-
-`m4escape.cmp` is a real shipped colormap (it is also in Jedi Knight). It is a reasonable runner-up for the leftover 13sky set, but it is not the pick that makes those six textures match the level-12 skies.
+<a id="s6l1-and-m4escape"></a>The hidden MotS level `S6L1.jkl` sits loose inside `Resource\VIDEO\UNSUPPORTED.ZIP`, not in the episode. Its world colormap list is `M4escape.cmp` first, then `01narsh.cmp`, and it lists the sky material `m4sky4.mat`. Dark Kyle in that level is [Finding 19](d-unused-scripts.md#finding-19). `m4escape.cmp` is a real shipped colormap (it is also in Jedi Knight). It is a reasonable runner-up for the leftover 13sky set, but it is not the pick that makes those six textures match the level-12 skies.
 
 ## Reserved palette slots
 
@@ -58,24 +49,13 @@ Every stock Jedi Knight and Mysteries of the Sith colormap uses the same 256-slo
 <figcaption>Stock colormap palette layout, drawn from <code>dflt.cmp</code>. Yellow outlines mark fullbright slots (1–31 and 63), which the chart measures as the same colour at all 64 light levels in every stock colormap. Cyan outlines mark the two fixed specials: index 0 (black, used for transparent texels) and index 255 (white). The white box covers the 63 level-specific slots, 192–254, which <code>dflt.cmp</code> fills with magenta.</figcaption>
 </figure>
 
-The left side is the 256 colours in index order, 16 to a row. The right-hand labels name the colour families in each shared block: fullbright greens, reds and yellow-browns in 1–15; fullbright light blues, oranges and a blue in 16–31; grey ramps in 32–63 (with 63 a black that is never shaded); blue-grey ramps in 64–95; then peach, yellow-to-dark-red, lime, rust, reds, blues, copper, tan, greens and purples up through 191.
-
-The chart also records index histograms from about 3,600 stock Jedi Knight and MotS 3DO material cells. Fullbright slots 1–31 show up heavily on saber blades, Force-effect materials, computer screens, signs, lamps and jetpack exhaust. Kyle, MotS Mara and stormtrooper materials use none of the 192+ slots, so they look right in any level. Jedi Knight Mara materials, and some level-only creatures and props, do use those slots and need their own level colormap — the classic “pink” problem when those materials are drawn with `dflt.cmp`.
-
-A short list of exceptions found in the stock files is on the chart, including MotS `54sith.cmp` nudging a few shared slots, Jedi Knight tint maps treating index 0 differently, and Jedi Knight `04farm.cmp` making index 255 magenta instead of white. The layout comes from a byte-by-byte compare of 32 stock colormaps (21 Jedi Knight, including `uicolormap` and the tint maps, and 11 MotS). The colour-family names are descriptive, read from the RGB values. The chart notes that light tables apply to software rendering; hardware or 3D mode may not make fullbright colours glow.
-
 ## Stock palettes
 
-Each strip below is one colormap's 256 colours, left to right from index 0 to 255. These are the main world colormaps shipped in JK `Res2.gob` and MotS `JKMRES.GOO`. Short lighting variants such as `01redmap.cmp` and `16red.cmp` are omitted here. `dflt.cmp` is shown in the comparison figure above, not as a level palette.
+Each strip below is one colormap's 256 colours, left to right from index 0 to 255. These are the main world colormaps shipped in JK `Res2.gob` and MotS `JKMRES.GOO`. Palettes that both games share have the same 256 colours, so each of those is shown once. Short lighting variants such as `01redmap.cmp` and `16red.cmp` are omitted here. `dflt.cmp` is shown in the comparison figure above, not as a level palette. MotS `01narsh2.cmp` and `41escort.cmp` are unused by any regular level; see [Finding 27](f-headers-dates.md#finding-27).
 
 <figure class="finding-figure" markdown="1">
-![Palette strips for the main Jedi Knight level colormaps: 01narsh, 03house, 04farm, 06baron, 09fuel, 10cargo, 11pic, 12escape, 15maw, 16fall, 17sarris, 19descent, 20val and m4escape.](assets/colormaps/palette-jk-levels.webp)
-<figcaption>Main Jedi Knight level colormaps from <code>Resource\Res2.gob\misc\cmp</code> — palette index 0 is on the left, 255 on the right.</figcaption>
-</figure>
-
-<figure class="finding-figure" markdown="1">
-![Palette strips for the main Mysteries of the Sith level colormaps: 01narsh, 01narsh2, 03house, 06baron, 09fuel, 10cargo, 41escort, 54sith and m4escape.](assets/colormaps/palette-mots-levels.webp)
-<figcaption>Main Mysteries of the Sith level colormaps from <code>Resource\JKMRES.GOO\misc\cmp</code>.</figcaption>
+![Palette strips for the main Jedi Knight and Mysteries of the Sith level colormaps, grouped into palettes both games share, Jedi Knight only, and Mysteries of the Sith only. 01narsh2 and 41escort are marked unused.](assets/colormaps/palette-stock-levels.webp)
+<figcaption>Main world colormaps from JK <code>Resource\Res2.gob\misc\cmp</code> and MotS <code>Resource\JKMRES.GOO\misc\cmp</code> — palette index 0 is on the left, 255 on the right. Shared palettes have the same 256 colours in both games. MotS-only <code>01narsh2.cmp</code> and <code>41escort.cmp</code> are unused.</figcaption>
 </figure>
 
 ## Related findings

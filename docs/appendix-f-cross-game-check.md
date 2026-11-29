@@ -10,7 +10,7 @@ Items from the first version of this document that the check against both games 
 | yss.3do | MotS JKMRES | The ysalamiri is used in MotS (ys.3do in s5l2_darkswamp and KFY maps k1-k5). yss is the unreferenced shoulder export of the same model. | Moved to alternate exports |
 | ligt.3do | JK Res2 | Earlier copy of the Force Lightning segment. Both games use ligt2.3do (same texture, same 30 vertices) via +force_ltpeice. | Reworded: effect is used, this copy is not |
 | kysnap3.key | JK Res2 + MotS JKMRES | Unused in JK but used in MotS (s5l2_darkswamp, s5l4_lowersith, a MotS puppet). | Corrected |
-| sab0.3do | JK + MotS | Used in both games. | Removed from the unused list |
+| sab0.3do | JK + MotS | Used in both games. | Removed from the unused list at the time. **Superseded** by [Finding 44](e-weapons-animations-models.md#finding-44): almost every JK level lists the `+force_saber` template, but no JK script fires it. |
 | bikeacl1.wav, biketrn1.wav | JK Res1hi | Played in JK level 4 by 04_soundofcars.cog. | Removed from the unused list |
 | 13wcanw7.mat | MotS JKMRES | Used by MotS s1l1_rebelbase. | Removed from the contact sheet; noted |
 | 13fwater.mat | MotS JKMRES | Byte-identical to the JK texture used in 04escapehouse, 06bbarons, 17asarris. | Excluded from the unused 13 count (41 of 43) |

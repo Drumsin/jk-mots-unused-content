@@ -47,8 +47,8 @@ wct3x4.3do: ... '...\LevelSpecific\13pipes\wct3x4\Wct3x4.prj in VISUAL mode with
 </figure>
 
 <figure class="finding-figure" markdown="1">
-![Unused level 13 textures: 13wcanw7 (13rock; MotS also reuses it in s1l1_rebelbase), zpip4/7/8 (zpip), 13sky (shown with JK 12escape.cmp, best guess) and a canyon wall](renders/swatch_13pipes.png)
-<figcaption>Unused level 13 textures: 13wcanw7 (13rock; MotS also reuses it in s1l1_rebelbase), zpip4/7/8 (zpip), 13sky (shown with JK 12escape.cmp, best guess) and a canyon wall</figcaption>
+![13wcanw2.mat, an unused level-13 canyon wall that is not used by the models above](renders/swatch_13pipes.png)
+<figcaption><code>13wcanw2.mat</code>, an unused level-13 canyon wall. The textures on the rock and pipe models above are already visible on those renders; the leftover 13sky set is compared on the <a href="colormaps.md#why-older-images-looked-purple">Colormaps</a> page.</figcaption>
 </figure>
 
 <div class="finding-head" markdown="block">
@@ -136,8 +136,8 @@ The first published render of 16world used a guessed MotS colormap (`10cargo.cmp
 </figure>
 
 <figure class="finding-figure" markdown="1">
-![16world / 16spir textures](renders/swatch_16.png)
-<figcaption>16world / 16spir textures</figcaption>
+![16world.mat under JK 04farm.cmp, with the 16spir textures](renders/swatch_16.png)
+<figcaption><code>16world.mat</code> under JK <code>04farm.cmp</code> (a best guess, the same palette as the render above), with the 16spir textures.</figcaption>
 </figure>
 
 <div class="finding-head" markdown="block">
