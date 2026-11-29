@@ -925,3 +925,24 @@ html .md-footer-meta.md-typeset .md-social a:active {
   font-size: 0.78em;
   color: var(--jk-caption);
 }
+
+/* Site-themed tip / admonition boxes (rust + gold instead of Material green) */
+.md-typeset .admonition.tip,
+.md-typeset details.tip {
+  border-color: #cd6500;
+  background-color: rgba(45, 18, 13, 0.55);
+  box-shadow: none;
+}
+.md-typeset .tip > .admonition-title,
+.md-typeset .tip > summary {
+  background-color: rgba(205, 101, 0, 0.18);
+  border-left-color: #cd6500;
+}
+.md-typeset .tip > .admonition-title::before,
+.md-typeset .tip > summary::before {
+  background-color: #ecb200;
+}
+[data-md-color-scheme="default"] .md-typeset .admonition.tip,
+[data-md-color-scheme="default"] .md-typeset details.tip {
+  background-color: rgba(205, 101, 0, 0.06);
+}
