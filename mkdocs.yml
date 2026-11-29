@@ -8,7 +8,7 @@ copyright: >
   Have a new finding, a correction, or a file worth another look?
   <a href="https://github.com/Drumsin/jk-mots-unused-content/issues/new/choose">Open an issue on GitHub</a>.
   &middot;
-  <a href="https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.2/JK_MotS_Unused_Content_Findings_v2.2.pdf">Download PDF (v2.2)</a>
+  <a href="https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.3/JK_MotS_Unused_Content_Findings_v2.3.pdf">Download PDF (v2.3)</a>
   <div class="site-disclaimer">Unofficial fan project. Not affiliated with or endorsed by Lucasfilm Ltd. or Disney. Star Wars, Jedi Knight and Mysteries of the Sith are trademarks of Lucasfilm Ltd.</div>
 
 theme:
@@ -50,9 +50,9 @@ theme:
 
 extra:
   generator: false
-  version: v2.2
+  version: v2.3
   issues_url: https://github.com/Drumsin/jk-mots-unused-content/issues/new/choose
-  pdf_url: https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.2/JK_MotS_Unused_Content_Findings_v2.2.pdf
+  pdf_url: https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.3/JK_MotS_Unused_Content_Findings_v2.3.pdf
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/Drumsin/jk-mots-unused-content

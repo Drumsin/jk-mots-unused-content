@@ -88,3 +88,12 @@ A pass through the catalogue for repeated information and figures that showed th
 ## Colormaps: tighter sky grid and retuned palette figures (preview, not a numbered findings release)
 
 - The 13sky grid no longer includes the `10cargo.cmp` row, which repeated the wrong-palette lesson already taught by `dflt.cmp`. The remaining rows are the placeholder, the best fit and the runner-up. The other palette figures were retuned so labels use the site type, a mark at slot 192 shows where level-specific colours begin, and the reserved-slots chart shows the actual magenta of those slots.
+
+## v2.3: site-themed PDF, redundancy cleanup and colormap fixes
+
+29 November 2026
+
+- A print-ready PDF in the site's rust-and-gold look, with the same cover, colours and layout as the web catalogue.
+- Figures keep their original white backgrounds and plain labels, so they stay readable if the site theme changes.
+- The reserved-slots colormap chart is the original version.
+- This release also includes the earlier site cleanup and colormap corrections already described above.
