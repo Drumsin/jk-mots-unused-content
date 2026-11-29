@@ -825,13 +825,18 @@ html .md-footer-meta.md-typeset .md-social a:active {
   display: none;
 }
 
-/* Home hero: short montage of JK/MotS menu art, unused skies, and
-   leftover textures (not the official title art).
-   Sources, left to right:
-     mots/m4sky4.png (MotS S6L1 sky, M4escape.cmp),
-     ui/bm/bkmulti.png, bksingle.png, bkloading.png (JK Res1hi),
-     ui/bm/bkmain.png lower rust/fire only (no wordmark).
-   object-position is biased to the bottom so the saber hilt stays in
+/* Home hero: unused-content field (not official title art, no saber,
+   no lightning, no used shipping menu art as the main field).
+   Sources, left to right, blended as one strip:
+     13sky (warm out4 clouds and purple out5/13sky04 wrong-colormap),
+     16world.3do cylinder + pale 16world render (cut level 16),
+     13wcanw6/7 canyon and 13wrust1 leftover level-13 walls,
+     03trcr.3do unused tractor (gold wire + its rust mats),
+     tspd.3do unused speeder (mostly underdeveloped wire, some
+       wrong-colormap fills — most TS-* mats were never extracted),
+     unused Katarn-house 03pict* frescoes, 03wplt* plates, 03w06 plaster,
+     repv.3do cut rifle (gold wire ghost, some barrel/hand textures).
+   object-position is biased to the bottom so the models stay in
    frame when wide viewports crop the short strip. */
 .jk-hero {
   position: relative;
