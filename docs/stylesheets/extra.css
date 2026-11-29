@@ -672,7 +672,9 @@ html .md-footer-meta.md-typeset .md-social a:active {
   border: 0;
 }
 
-/* Image + caption travel as one figure: snug caption, clear gap after. */
+/* Image + caption travel as one figure: snug caption, clear gap after.
+   Shrink-wrap the lightbox link so a narrow image is not framed as a
+   full-width box with empty dark space beside it. */
 .md-typeset figure.finding-figure {
   display: block;
   margin: 0.25em 0 1.75em;
@@ -682,7 +684,11 @@ html .md-footer-meta.md-typeset .md-social a:active {
   margin: 0;
   padding: 0;
 }
-.md-typeset figure.finding-figure a.glightbox,
+.md-typeset figure.finding-figure a.glightbox {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+}
 .md-typeset figure.finding-figure img {
   display: block;
   margin: 0;
@@ -933,8 +939,8 @@ html .md-footer-meta.md-typeset .md-social a:active {
   padding-right: 0.7rem;
 }
 
-/* Finding images get a thin JK-orange frame, like bkdialog's border. */
-.md-typeset figure.finding-figure a.glightbox,
+/* Finding images get a thin JK-orange frame, like bkdialog's border.
+   Apply the frame to the image only, not the (previously full-width) link. */
 .md-typeset figure.finding-figure img {
   box-shadow:
     0 0 0 1px #732700,
