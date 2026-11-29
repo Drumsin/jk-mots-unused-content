@@ -49,6 +49,21 @@ The hidden MotS level `S6L1.jkl` sits loose inside `Resource\VIDEO\UNSUPPORTED.Z
 
 `m4escape.cmp` is a real shipped colormap (it is also in Jedi Knight). It is a reasonable runner-up for the leftover 13sky set, but it is not the pick that makes those six textures match the level-12 skies.
 
+## Reserved palette slots
+
+Every stock Jedi Knight and Mysteries of the Sith colormap uses the same 256-slot layout. The chart below shows stock `dflt.cmp`, which is identical in both games. Indices 0–191 and 255 are shared by every stock level colormap; slots 192–254 change from level to level, with a few exceptions noted on the chart itself.
+
+<figure class="finding-figure" markdown="1">
+![Jedi Knight and Mysteries of the Sith stock colormap palette layout. A numbered 16-by-16 grid of dflt.cmp colours, with labels for each reserved range, a box around the level-specific slots 192–254, and notes on what uses those slots and which stock files are exceptions.](assets/colormaps/reserved-slots.webp)
+<figcaption>Stock colormap palette layout, drawn from <code>dflt.cmp</code>. Yellow outlines mark fullbright slots (1–31 and 63), which the chart measures as the same colour at all 64 light levels in every stock colormap. Cyan outlines mark the two fixed specials: index 0 (black, used for transparent texels) and index 255 (white). The white box covers the 63 level-specific slots, 192–254, which <code>dflt.cmp</code> fills with magenta.</figcaption>
+</figure>
+
+The left side is the 256 colours in index order, 16 to a row. The right-hand labels name the colour families in each shared block: fullbright greens, reds and yellow-browns in 1–15; fullbright light blues, oranges and a blue in 16–31; grey ramps in 32–63 (with 63 a black that is never shaded); blue-grey ramps in 64–95; then peach, yellow-to-dark-red, lime, rust, reds, blues, copper, tan, greens and purples up through 191.
+
+The chart also records index histograms from about 3,600 stock Jedi Knight and MotS 3DO material cells. Fullbright slots 1–31 show up heavily on saber blades, Force-effect materials, computer screens, signs, lamps and jetpack exhaust. Kyle, MotS Mara and stormtrooper materials use none of the 192+ slots, so they look right in any level. Jedi Knight Mara materials, and some level-only creatures and props, do use those slots and need their own level colormap — the classic “pink” problem when those materials are drawn with `dflt.cmp`.
+
+A short list of exceptions found in the stock files is on the chart, including MotS `54sith.cmp` nudging a few shared slots, Jedi Knight tint maps treating index 0 differently, and Jedi Knight `04farm.cmp` making index 255 magenta instead of white. The layout comes from a byte-by-byte compare of 32 stock colormaps (21 Jedi Knight, including `uicolormap` and the tint maps, and 11 MotS). The colour-family names are descriptive, read from the RGB values. The chart notes that light tables apply to software rendering; hardware or 3D mode may not make fullbright colours glow.
+
 ## Stock palettes
 
 Each strip below is one colormap's 256 colours, left to right from index 0 to 255. These are the main world colormaps shipped in JK `Res2.gob` and MotS `JKMRES.GOO`. Short lighting variants such as `01redmap.cmp` and `16red.cmp` are omitted here. `dflt.cmp` is shown in the comparison figure above, not as a level palette.
