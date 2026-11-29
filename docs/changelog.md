@@ -84,3 +84,7 @@ A pass through the catalogue for repeated information and figures that showed th
 ## Colormaps: 12sky3 flecks and the 12sky line (preview, not a numbered findings release)
 
 - The 13sky-grid caption now calls only `12sky3` a real sky of `12escape.jkl`; `12sky` is MotS-only. A short note under the figure explains that the bright orchid flecks on `12sky3`, `12sky` and `13sky04` are painted into those textures, not a palette mistake.
+
+## Colormaps: tighter sky grid and retuned palette figures (preview, not a numbered findings release)
+
+- The 13sky grid no longer includes the `10cargo.cmp` row, which repeated the wrong-palette lesson already taught by `dflt.cmp`. The remaining rows are the placeholder, the best fit and the runner-up. The other palette figures were retuned so labels use the site type, a mark at slot 192 shows where level-specific colours begin, and the reserved-slots chart shows the actual magenta of those slots.
