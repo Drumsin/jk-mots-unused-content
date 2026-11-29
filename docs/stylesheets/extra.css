@@ -818,8 +818,8 @@ html .md-footer-meta.md-typeset .md-social a:active {
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
 }
 
-/* Pixel statue logo: 16px master, nearest-scaled, no padding so it
-   fills the header slot instead of sitting small in a padded box. */
+/* Framed statue header logo: 96px 2x asset, shown at 2.4rem (48px).
+   Smooth scaling — the pixel icon is only used for favicons. */
 .md-header__button.md-logo,
 .md-nav__button.md-logo {
   display: inline-flex;
@@ -835,8 +835,6 @@ html .md-footer-meta.md-typeset .md-social a:active {
   display: block;
   width: 2.4rem;
   height: 2.4rem;
-  image-rendering: pixelated;
-  image-rendering: crisp-edges;
 }
 /* Keep the header logo visible next to the title on small screens.
    Material hides it under 76.234375em in favour of the drawer logo. */
