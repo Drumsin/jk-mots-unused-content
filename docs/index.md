@@ -6,7 +6,7 @@ title: How to read this catalogue
 
 **Version 2.2** — November 2026
 
-Have a new finding, a correction, or a file worth another look? [Open an issue on GitHub](https://github.com/Drumsin/jk-mots-unused-content/issues/new/choose). You can also [download the PDF (v2.2)](https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.2/JK_MotS_Unused_Content_Findings_v2.2.pdf) or the [zip of the folder](https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.2/JK_MotS_Unused_Content_Findings_v2.2.zip).
+Have a new finding, a correction, or a file worth another look? [Open an issue on GitHub](https://github.com/Drumsin/jk-mots-unused-content/issues/new/choose). You can also [download the PDF (v2.3)](https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.3/JK_MotS_Unused_Content_Findings_v2.3.pdf) or the [zip of the folder](https://github.com/Drumsin/jk-mots-unused-content/releases/download/v2.2/JK_MotS_Unused_Content_Findings_v2.2.zip).
 
 <a id="about-this-document"></a>This site is the web edition of the catalogue of unused, orphaned and leftover files in the retail *Star Wars Jedi Knight: Dark Forces II* (JK) and *Mysteries of the Sith* (MotS) data. Many of them are leftovers from cut levels, early tests and earlier versions of models and scripts. Each finding gives the exact location so anyone can open the file and check it. Use the sidebar to jump to a section, or the table of contents on each page to jump to a finding. Every finding has a stable link, for example [Finding 34](g-hints-in-comments.md#finding-34).
 
