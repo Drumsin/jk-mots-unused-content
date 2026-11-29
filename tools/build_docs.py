@@ -27,7 +27,7 @@ CSV_CANDIDATES = [
     Path("/workspace/notes/jk_mots_unused"),
 ]
 
-VERSION = "v2.2"
+VERSION = "v2.3"
 VERSION_MONTH = "November 2026"
 REPO = "https://github.com/Drumsin/jk-mots-unused-content"
 ISSUE = f"{REPO}/issues/new/choose"
@@ -844,7 +844,7 @@ def write_data_files_page() -> list[str]:
         "- **Cross-check JK against MotS.** MotS reuses a lot of JK data. The cross-game tables show whether a file is unused in both games, or a leftover copy of something the other game actually uses.",
         "- **Build on it for mods and restorations.** If you are putting a cut weapon or texture back into a level, the lists give you the exact file names, which archive they live in, and which textures or keys belong with them.",
         "",
-        f"If you want everything in one go, a [zip of the whole folder]({ZIP_URL}) (PDF, these data files, and the renders) is in the [v2.2 release]({REPO}/releases/tag/{VERSION}).",
+        f"If you want everything in one go, a [zip of the whole folder]({ZIP_URL}) (PDF, these data files, and the renders) is in the [{VERSION} release]({REPO}/releases/tag/{VERSION}).",
         "",
         "## The files",
         "",

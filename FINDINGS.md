@@ -1,6 +1,6 @@
 # Jedi Knight & Mysteries of the Sith: Unused, orphaned and leftover content in the shipped game data
 
-**Version 2.2** — November 2026
+**Version 2.3** — November 2026
 
 Have a new finding, a correction, or a file this document should look at again? Please [open an issue](https://github.com/Drumsin/jk-mots-unused-content/issues/new/choose) and tell us about it. Screenshots and exact file names help a lot. If you don't use GitHub, you can still post in Discord and it will be relayed here.
 
@@ -10,7 +10,7 @@ Research notes with file locations, quoted evidence, renders and source ratings.
 
 *ks.3do, the unused Kyle-on-speeder-bike model from MotS JKMRES.GOO, posed with its own ksgo.key animation. Grey parts use textures that never shipped.*
 
-A print-ready PDF and a zip of this version are on the [Releases](https://github.com/Drumsin/jk-mots-unused-content/releases/tag/v2.2) page.
+A print-ready PDF and a zip of this version are on the [Releases](https://github.com/Drumsin/jk-mots-unused-content/releases/tag/v2.3) page.
 
 ## Contents
 
