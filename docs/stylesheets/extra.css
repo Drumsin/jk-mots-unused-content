@@ -977,3 +977,31 @@ html .md-footer-meta.md-typeset .md-social a:active {
 [data-md-color-scheme="default"] .md-typeset details.tip {
   background-color: rgba(205, 101, 0, 0.06);
 }
+
+/* Floating "Back to top" button: opaque warm-brown fill, orange rim, cream
+   label, so it stands apart from the page and the text behind it. */
+.md-top {
+  color: #f3eedd;
+  background-color: var(--md-primary-fg-color);
+  border: 2px solid var(--jk-orange);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(0, 0, 0, 0.35);
+  font-weight: 600;
+}
+[data-md-color-scheme="default"] .md-top {
+  border-color: var(--jk-orange-deep);
+}
+.md-top:hover,
+.md-top:focus {
+  color: var(--jk-chip-fg);
+  background-color: var(--jk-orange);
+  border-color: var(--jk-orange-deep);
+}
+.md-top:focus-visible,
+.md-top.focus-visible {
+  outline: 3px solid var(--jk-orange);
+  outline-offset: 2px;
+}
+[data-md-color-scheme="default"] .md-top:focus-visible,
+[data-md-color-scheme="default"] .md-top.focus-visible {
+  outline-color: var(--jk-orange-deep);
+}
